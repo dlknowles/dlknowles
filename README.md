@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Lee 👋
 
-<!--
-**dlknowles/dlknowles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a senior software engineer with a focus on developer experience, R&D, internal tooling, and modern full-stack development. I build tools, frameworks, and automation that help teams ship faster with fewer headaches.
 
-Here are some ideas to get you started:
+## Recent Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### React Dev Toolkit (VS Code Extension)
+A VS Code extension that generates React components, hooks, and context providers using best-practice templates.  
+Marketplace: https://marketplace.visualstudio.com/items?itemName=LeeKnowles.react-dev-toolkit  
+Repo: https://github.com/dlknowles/vscode-react-dev-toolkit
+
+### gen-web (Project Generator CLI)
+A TypeScript-based CLI that scaffolds Vite + React + Tailwind apps instantly, designed for portability and minimal setup.  
+npm: https://www.npmjs.com/package/gen-web  
+Repo: https://github.com/dlknowles/vscode-react-dev-toolkit
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/dlknowles  

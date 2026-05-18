@@ -1,7 +1,6 @@
 # Hi, I'm Lee 👋
 
-I'm a senior software engineer focused on developer experience, R&D, internal tooling, and modern full-stack development.  
-I build tools, workflows, and automation that help teams move faster and reduce cognitive load, especially around React, TypeScript, and .NET ecosystems.
+I'm a senior software engineer focused on developer experience, R&D, internal tooling, and modern full-stack development.
 
 My work centers around creating systems that scale cleanly, simplify onboarding, and cut down repetitive effort.
 

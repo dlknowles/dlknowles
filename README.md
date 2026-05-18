@@ -24,30 +24,15 @@ Repo: https://github.com/dlknowles/gen-web
 
 ## Technical Focus Areas
 
-- React, TypeScript, Node.js  
-- C#, ASP.NET Core MVC  
-- Vite, Tailwind CSS  
-- Developer tooling & automation  
-- Internal platforms & productivity engineering  
-- Code generation, templates, workflow optimization  
-- System modernization and architectural refactoring  
+- C#, ASP.NET Core MVC
+- TypeScript, Node.js
+- Tailwind CSS
+- Full-stack development
+- Developer tooling & automation
+- Internal platforms & productivity engineering
+- Code generation, templates, workflow optimization
+- System modernization and architectural refactoring
 - Performance tuning (backend + frontend)
-
----
-
-## What I'm Currently Working On
-
-- Expanding React Dev Toolkit with additional generators (tests, stories, advanced templates)  
-- Improving gen-web with premium templates and more flexible scaffolding options  
-- Exploring developer ergonomics and small-scale DX optimizations that compound over time  
-
----
-
-## Background
-
-- 15+ years of experience across federal HR systems, high-traffic platforms, and modernization efforts  
-- Veteran with experience leading and mentoring engineering teams  
-- Strong interest in roles involving DevEx, R&D, internal tooling, platform engineering, and technical innovation  
 
 ---
 
